@@ -1,0 +1,15 @@
+{
+  "name": "Curso p5.js",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ritwickdey.LiveServer"
+      ],
+      "settings": {
+        "liveServer.settings.donotShowInfoMsg": true
+      }
+    }
+  },
+  "forwardPorts": [5500]
+}
