@@ -4,10 +4,16 @@
   "customizations": {
     "vscode": {
       "extensions": [
-        "ritwickdey.LiveServer"
+        "ritwickdey.LiveServer",
+        "MS-CEINTL.vscode-language-pack-es",
+        "esbenp.prettier-vscode",
+        "naumovs.color-highlight"
       ],
       "settings": {
-        "liveServer.settings.donotShowInfoMsg": true
+        "liveServer.settings.donotShowInfoMsg": true,
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.fontSize": 15
       }
     }
   },
